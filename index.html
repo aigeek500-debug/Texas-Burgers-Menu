@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d18"><meta name="description" content="Explore Texas Burgers food menu, 3D previews, AR experiences and deals powered by See2Eat.">
+<title>Texas Burgers | See2Eat AR Menu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+</head>
+<body>
+<div class="topline"><span>SEE2EAT / IMMERSIVE MENU</span><span>SCAN · EXPLORE · EXPERIENCE</span></div>
+<header class="header">
+ <a class="brand" href="#top"><img src="assets/images/texas logo.jpg" alt="Texas Burgers logo"><span>TEXAS <b>BURGERS</b></span></a>
+ <button class="menu-toggle" aria-label="Open navigation" id="menuToggle">☰</button>
+ <nav id="nav"><a href="#menu">AR Menu</a><a href="#picture-deals">Picture Deals</a><a href="#text-deals">More Deals</a><a class="nav-cta" href="#footer">See2Eat</a></nav>
+</header>
+<main id="top">
+<section class="intro"><div class="intro-copy"><p class="eyebrow">A NEW WAY TO EXPERIENCE YOUR FOOD</p><h1>YOUR MENU.<br><em>IN ANOTHER DIMENSION.</em></h1><p>Explore the Texas Burgers menu, inspect selected dishes in 3D and bring them into your space with augmented reality on supported devices.</p><a class="btn primary" href="#menu">Explore AR Menu <span>↘</span></a></div><div class="intro-visual"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><img src="assets/images/dallas burger.png" alt="Dallas burger"><span class="orbit-label">3D / AR READY</span></div></section>
+<section class="section menu-section" id="menu"><div class="section-head"><div><p class="eyebrow">01 / INTERACTIVE FOOD COLLECTION</p><h2>THE AR<br><em>MENU.</em></h2></div><p class="section-note">Choose a dish to open its interactive 3D model. On a compatible phone, tap “View in AR” to place the food in your surroundings.</p></div><div class="ar-tip"><span class="tip-icon">✦</span><div><strong>See it before you order.</strong><small>Rotate the model with your finger or mouse. AR requires a supported device and browser.</small></div></div><div class="category-nav" id="categoryNav"></div><div id="menuGroups"></div></section>
+<section class="section deals-section" id="picture-deals"><div class="section-head"><div><p class="eyebrow">02 / FEATURED PROMOTIONS</p><h2>DEALS WITH<br><em>THE VISUALS.</em></h2></div><p class="section-note">Explore the restaurant's promotional deals with their supplied campaign artwork.</p></div><div class="deal-grid picture-grid" id="pictureDealGrid"></div></section>
+<section class="section text-deals-section" id="text-deals"><div class="section-head"><div><p class="eyebrow">03 / MORE WAYS TO SAVE</p><h2>BIG DEALS.<br><em>NO PICTURES NEEDED.</em></h2></div><p class="section-note">Clean, easy-to-read deal cards keep every offer clear without relying on promotional images.</p></div><div class="deal-grid text-grid" id="textDealGrid"></div></section>
+</main>
+<footer id="footer"><div class="footer-top"><div class="footer-brand"><img src="assets/images/texas logo.jpg" alt="Texas Burgers logo"><div><strong>Powered by <b>See2Eat</b></strong><small>Immersive menus. Better food discovery.</small></div></div><div class="footer-contact"><span>GET IN TOUCH</span><a href="tel:+923232955440">+92 323 2955440</a><a href="mailto:see2eatt@gmail.com">see2eatt@gmail.com</a></div></div><div class="footer-bottom"><span>Texas Burgers · Karachi, Pakistan</span><span>© <span id="year"></span> See2Eat. All rights reserved.</span></div></footer>
+<div class="viewer" id="viewer" aria-hidden="true"><div class="viewer-panel"><button class="viewer-close" id="viewerClose" aria-label="Close viewer">×</button><p class="eyebrow">SEE2EAT / 3D PREVIEW</p><h3 id="viewerTitle">Food preview</h3><p id="viewerNote" class="viewer-note">Rotate to explore the model.</p><model-viewer id="modelViewer" camera-controls auto-rotate shadow-intensity="1" exposure="1" ar ar-modes="webxr scene-viewer quick-look" loading="eager"><button slot="ar-button" class="btn primary ar-button">View in AR ↗</button></model-viewer><div class="viewer-hint">AR availability depends on your phone and browser. If AR is unsupported, use the interactive 3D viewer.</div></div></div>
+<script src="assets/js/app.js"></script>
+</body></html>
