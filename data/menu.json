@@ -1,0 +1,266 @@
+{
+  "items": [
+    {
+      "name": "Dallas Burger",
+      "price": "Rs. 299",
+      "cat": "Burgers",
+      "photo": "dallas burger.png",
+      "model": "dallas-burger.glb",
+      "usdz": "dallas-burger.usdz",
+      "doubleDecker": false
+    },
+    {
+      "name": "Houston Burger",
+      "price": "Rs. 449",
+      "cat": "Burgers",
+      "photo": "houston burger.png",
+      "model": "houston-burger.glb",
+      "usdz": "houston-burger.usdz",
+      "type": "Double Decker Burger",
+      "doubleDecker": true,
+      "doubleDeckerChoiceNote": "Available as a Double Decker Burger option."
+    },
+    {
+      "name": "Smoke House Burger",
+      "price": "Rs. 449",
+      "cat": "Burgers",
+      "photo": "smoke house burger.png",
+      "model": "smoke-house-burger.glb",
+      "usdz": "smoke-house-burger.usdz",
+      "type": "Double Decker Burger",
+      "doubleDecker": true,
+      "doubleDeckerChoiceNote": "Available as a Double Decker Burger option."
+    },
+    {
+      "name": "Corpus Burger",
+      "price": "Rs. 299",
+      "cat": "Burgers",
+      "photo": "corpus grill burger.png",
+      "model": "corpus-grill-burger.glb",
+      "usdz": "corpus-grill-burger.usdz",
+      "doubleDecker": false
+    },
+    {
+      "name": "Marfa Roll (Pitta)",
+      "price": "Rs. 299",
+      "cat": "Rolls",
+      "photo": "Marfa roll.png",
+      "model": "marfa-zinger-roll.glb",
+      "usdz": "marfa-zinger-roll.usdz",
+      "doubleDecker": false
+    },
+    {
+      "name": "Elpaso Fries",
+      "price": "Rs. 250",
+      "cat": "Fries",
+      "photo": "elapso fries.png",
+      "model": "elpaso-fries.glb",
+      "usdz": "elpaso-fries.usdz",
+      "doubleDecker": false
+    },
+    {
+      "name": "Elpaso Fries with Chicken Chunks",
+      "price": "Rs. 300",
+      "cat": "Fries",
+      "photo": "elpaso with chicken chunks.png",
+      "model": "ei-paso-fries-with-chunks.glb",
+      "usdz": "ei-paso-fries-with-chunks.usdz",
+      "doubleDecker": false
+    },
+    {
+      "name": "Super Delicious Wings (4 Pieces)",
+      "price": "Rs. 299",
+      "cat": "Other Items",
+      "photo": "4 pc wings.png",
+      "model": "4-pcs-chicken-wings.glb",
+      "usdz": "4-pcs-chicken-wings.usdz",
+      "doubleDecker": false
+    }
+  ],
+  "deals": [
+    {
+      "name": "Texas Double Decker Deal",
+      "price": "Rs. 699",
+      "items": "Any 2 Double Decker Burgers",
+      "group": "Special Deals & Combos",
+      "poster": "poster-03.jpg",
+      "ar": null,
+      "choices": [
+        "2 × Houston Burger",
+        "1 × Houston Burger + 1 × Smoke House Burger",
+        "2 × Smoke House Burger"
+      ]
+    },
+    {
+      "name": "Dallas Zinger Got Wings Deal",
+      "price": "Rs. 1,050",
+      "items": "3 Dallas Zinger Burgers + 6 Pieces Wings + 1 Elpaso Fries",
+      "group": "Special Deals & Combos",
+      "poster": "poster-08.jpg"
+    },
+    {
+      "name": "Night Cravings Deal",
+      "price": "Rs. 700",
+      "items": "3 Dallas Burgers of your choice",
+      "group": "Special Deals & Combos",
+      "poster": "poster-04.jpg"
+    },
+    {
+      "name": "Texas Supreme Deal",
+      "price": "Rs. 900",
+      "items": "2 Dallas Zinger Burgers + 2 Marfa Zinger Rolls",
+      "group": "Special Deals & Combos",
+      "poster": "poster-05.jpg"
+    },
+    {
+      "name": "Monday to Thursday Deal",
+      "price": "Rs. 1,000",
+      "items": "5 Zinger Burgers",
+      "group": "Special Deals & Combos",
+      "poster": "poster-06.jpg"
+    },
+    {
+      "name": "Trio Combo",
+      "price": "Rs. 1,000",
+      "items": "3 Dallas Zinger Burgers + 1 Large Elpaso Fries + 1 Drink (1 Litre)",
+      "group": "Special Deals & Combos",
+      "poster": "poster-07.jpg"
+    },
+    {
+      "name": "Texas Rodeo Deal",
+      "price": "Rs. 1,050",
+      "items": "2 Houston Burgers + 1 Elpaso Fries with Chicken + 1 Drink (345ml)",
+      "group": "Special Deals & Combos",
+      "poster": "poster-09.jpg"
+    },
+    {
+      "name": "Duo Deal",
+      "price": "Rs. 1,100",
+      "items": "2 Double Decker Burgers + 1 Elpaso Fries with Chicken + 2 Drinks (300ml each)",
+      "group": "Special Deals & Combos",
+      "poster": "poster-10.jpg",
+      "choices": [
+        "2 × Houston Burger",
+        "1 × Houston Burger + 1 × Smoke House Burger",
+        "2 × Smoke House Burger"
+      ]
+    },
+    {
+      "name": "Texas New Deal",
+      "price": "Rs. 1,200",
+      "items": "3 Dallas Zinger Burgers + 1 Marfa Zinger Roll + 1 Elpaso Fries with Chicken",
+      "group": "Special Deals & Combos",
+      "poster": "poster-11.jpg"
+    },
+    {
+      "name": "Texas Extreme Deal",
+      "price": "Rs. 1,200",
+      "items": "2 Dallas Zinger Burgers + 1 Houston Double Decker Burger + 1 Marfa Zinger Roll + 1 Elpaso Fries with Chicken",
+      "group": "Special Deals & Combos",
+      "poster": null
+    },
+    {
+      "name": "Weekend Deal (Friday to Sunday)",
+      "price": "Rs. 1,299",
+      "items": "3 Dallas Burgers + 2 Houston Double Decker Burgers",
+      "group": "Special Deals & Combos",
+      "poster": "poster-12.jpg"
+    },
+    {
+      "name": "Full House Feast",
+      "price": "Rs. 2,000",
+      "items": "4 Dallas Burgers + 2 Grilled Chicken Burgers + 1 Elpaso Fries with Chicken + 6 Pieces Wings + 1 Drink (1.5 Litre Coca-Cola)",
+      "group": "Special Deals & Combos",
+      "poster": "poster-13.jpg"
+    },
+    {
+      "name": "Texas We Seven Offer",
+      "price": "Rs. 2,750",
+      "items": "3 Dallas Zinger Burgers + 3 Houston Double Deckers + 3 Marfa Zinger Rolls + 1 Elpaso Fries with Chicken + 1 Drink (1 Litre)",
+      "group": "Special Deals & Combos",
+      "poster": "poster-14.jpg"
+    },
+    {
+      "name": "Deal 1",
+      "price": "Rs. 450",
+      "items": "1 Dallas Crispy Zinger Burger + 1 Salty Fries + 1 Drink (345ml)",
+      "group": "Single Person Deals",
+      "poster": "poster-02.jpg",
+      "note": "Available at Gulistan-e-Johar branch."
+    },
+    {
+      "name": "Deal 2",
+      "price": "Rs. 500",
+      "items": "1 Dallas Zinger Burger + 1 Elpaso Loaded Fries + 1 Drink (345ml)",
+      "group": "Single Person Deals",
+      "poster": "poster-02.jpg",
+      "note": "Available at Gulistan-e-Johar branch."
+    },
+    {
+      "name": "Deal One (Value Deal)",
+      "price": "Rs. 450",
+      "items": "2 Dallas Zinger Burgers",
+      "group": "Value Deals"
+    },
+    {
+      "name": "Deal Two (Value Deal)",
+      "price": "Rs. 450",
+      "items": "1 Dallas Burger + 1 Elpaso Fries",
+      "group": "Value Deals"
+    },
+    {
+      "name": "Deal Three (Value Deal)",
+      "price": "Rs. 550",
+      "items": "2 Corpus Grill Chicken Burgers",
+      "group": "Value Deals"
+    },
+    {
+      "name": "Deal Four (Value Deal)",
+      "price": "Rs. 599",
+      "items": "2 Dallas Burgers + 1 Elpaso Fries",
+      "group": "Value Deals"
+    },
+    {
+      "name": "Deal Five (Value Deal)",
+      "price": "Rs. 599",
+      "items": "2 Marfa Rolls + 1 Elpaso Fries",
+      "group": "Value Deals"
+    },
+    {
+      "name": "Family Deal 1",
+      "price": "Rs. 1,500",
+      "items": "4 Dallas Burgers + 2 Elpaso Fries + 1.5 Litre Drink",
+      "group": "Family Deals"
+    },
+    {
+      "name": "Family Deal 2",
+      "price": "Rs. 2,100",
+      "items": "Any 4 Double Deckers + 2 Elpaso Fries + 1.5 Litre Drink",
+      "group": "Family Deals",
+      "choices": [
+        "4 × Houston Burger",
+        "3 × Houston Burger + 1 × Smoke House Burger",
+        "2 × Houston Burger + 2 × Smoke House Burger",
+        "1 × Houston Burger + 3 × Smoke House Burger",
+        "4 × Smoke House Burger"
+      ]
+    },
+    {
+      "name": "Family Deal 3",
+      "price": "Rs. 1,699",
+      "items": "Any 2 Double Deckers + 2 Dallas Burgers + 2 Elpaso Fries + 1.5 Litre Drink",
+      "group": "Family Deals",
+      "choices": [
+        "2 × Houston Burger",
+        "1 × Houston Burger + 1 × Smoke House Burger",
+        "2 × Smoke House Burger"
+      ]
+    },
+    {
+      "name": "Family Deal 4",
+      "price": "Rs. 1,049",
+      "items": "4 Dallas Burgers + 1 Litre Drink",
+      "group": "Family Deals"
+    }
+  ]
+}
