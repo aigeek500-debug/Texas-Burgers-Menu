@@ -4,7 +4,7 @@ SEE2EAT × TEXAS BURGERS — GITHUB PAGES WEBSITE
 WHAT THIS PACKAGE CONTAINS
 --------------------------
 - index.html — website entry point.
-- assets/css/style.css — responsive futuristic styling.
+- assets/css/style.css — responsive futuristic red-and-black Texas burger styling.
 - assets/js/app.js — menu rendering, category navigation and 3D/AR viewer.
 - data/menu.json — menu items, prices, deals and Double Decker combinations.
 - assets/images/ — restaurant logo, food photographs and original deal posters.
@@ -84,3 +84,10 @@ MENU ACCURACY
 Existing menu data and prices were retained from the supplied website package. Please confirm
 current prices, availability, branch-specific restrictions and promotional terms with Texas Burgers
 before public launch.
+
+VISUAL UPDATE
+-------------
+This refresh uses a bold Texas Burgers red-and-black palette with warm golden accents.
+The text-only deals heading is now “MORE FLAVOR. MORE FOR YOUR MONEY.” and the
+supporting line is “Straight-up savings, stacked with flavor.” Existing menu data,
+prices, promotional artwork, 3D models, and AR behavior are retained.
